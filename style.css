@@ -1,0 +1,83 @@
+.glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* O hover só funciona se o card estiver minimizado */
+.btn-gradient.minimized:hover {
+    background-image: linear-gradient(135deg, #0ea5e9 0%, #22d3ee 50%, #2ecc71 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px -5px rgba(14, 165, 233, 0.4);
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from { 
+        opacity: 0; 
+        transform: translateY(10px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+/* ===== DARK MODE ===== */
+
+body.dark {
+    background-color: #0f172a; /* slate-900 */
+    color: #e2e8f0; /* slate-200 */
+}
+
+body.dark h1,
+body.dark h2,
+body.dark h3 {
+    color: #ffffff;
+}
+
+body.dark .card-dark {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+body.dark .card-border {
+    border-color: rgba(255,255,255,0.1);
+}
+
+body.dark .btn-theme {
+    background: rgba(255,255,255,0.1);
+    border-color: rgba(255,255,255,0.1);
+    color: #e2e8f0;
+}
+
+body.dark .btn-theme:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* Adaptações para o conteúdo expandido no Dark Mode */
+body.dark .max-content h3 {
+    color: #ffffff;
+}
+
+body.dark .max-content p,
+body.dark .max-content ul,
+body.dark .max-content li {
+    color: #cbd5e1;
+}
+
+body.dark .btn-close:hover {
+    color: #f8fafc;
+}
+
+body.dark .dark-border-custom {
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+body.dark .img-dark-custom {
+    border-color: rgba(255, 255, 255, 0.1);
+    opacity: 0.9;
+}
